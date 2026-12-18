@@ -24,21 +24,21 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  name             : "Shreya Ratogi"
+  pronouns         : "she/her"  
+  bio              : "Computational chemist studying enzyme mechanisms, self-assembly and materials with QM/MM and enhanced-sampling simulations."
+  location         : "Kyoto, Japan"
+  employer         : "Kyoto University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "shreya.rastogi.01@gmail.com, rastogi.shreya.3x@kyoto-u.ac.jp" 
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=oG7Ek10AAAAJ&hl=en&oi=ao"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            : "https://orcid.org/0009-0001-8075-1706"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
